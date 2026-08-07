@@ -43,7 +43,7 @@ function App() {
           </p>
           <div className="hero-buttons">
   <a
-    href="/Shivanand_Gourkar_Resume.pdf"
+    href="/Shivanandgourkar.pdf"
     download
     className="resume-button"
   >
@@ -185,50 +185,80 @@ function App() {
     </div>
 
     <div className="skill-category">
-      <h3>Database</h3>
+  <h3>Backend & Database</h3>
 
-      <div className="skill-list">
+  <div className="skill-list">
 
-        <div className="skill-item">
-          <SiMysql />
-          <span>MySQL</span>
-        </div>
-
-        <div className="skill-item">
-          <SiMongodb />
-          <span>MongoDB</span>
-        </div>
-
-      </div>
+    <div className="skill-item">
+      <SiMysql />
+      <span>MySQL</span>
     </div>
+
+    <div className="skill-item">
+      <SiMongodb />
+      <span>MongoDB</span>
+    </div>
+
+    <div className="skill-item">
+      <FaCode />
+      <span>Node.js</span>
+    </div>
+
+    <div className="skill-item">
+      <FaCode />
+      <span>Express.js</span>
+    </div>
+
+    <div className="skill-item">
+      <FaCode />
+      <span>REST APIs</span>
+    </div>
+
+    <div className="skill-item">
+      <FaCode />
+      <span>JWT Authentication</span>
+    </div>
+
+  </div>
+</div>
 
     <div className="skill-category">
-      <h3>Web Technologies</h3>
+  <h3>Web Technologies</h3>
 
-      <div className="skill-list">
+  <div className="skill-list">
 
-        <div className="skill-item">
-          <FaHtml5 />
-          <span>HTML5</span>
-        </div>
-
-        <div className="skill-item">
-          <FaCss3Alt />
-          <span>CSS3</span>
-        </div>
-
-        <div className="skill-item">
-          <FaBootstrap />
-          <span>Bootstrap</span>
-        </div>
-
-        <div className="skill-item">
-          <FaReact />
-          <span>React.js</span>
-        </div>
-
-      </div>
+    <div className="skill-item">
+      <FaHtml5 />
+      <span>HTML5</span>
     </div>
+
+    <div className="skill-item">
+      <FaCss3Alt />
+      <span>CSS3</span>
+    </div>
+
+    <div className="skill-item">
+      <FaBootstrap />
+      <span>Bootstrap</span>
+    </div>
+
+    <div className="skill-item">
+      <FaReact />
+      <span>React.js</span>
+    </div>
+
+    <div className="skill-item">
+      <FaCode />
+      <span>Tailwind CSS</span>
+    </div>
+
+    <div className="skill-item">
+      <FaCode />
+      <span>Axios</span>
+    </div>
+
+  </div>
+</div>
 
     <div className="skill-category">
       <h3>Tools</h3>
@@ -243,6 +273,20 @@ function App() {
         <div className="skill-item">
           <FaGithub />
           <span>GitHub</span>
+        </div>
+        <div className="skill-item">
+         <FaCode />
+          <span>Postman</span>
+        </div>
+
+        <div className="skill-item">
+          <FaCode />
+          <span>Vercel</span>
+        </div>
+
+        <div className="skill-item">
+          <FaCode />
+          <span>Render</span>
         </div>
 
         <div className="skill-item">
@@ -264,6 +308,7 @@ function App() {
   <FaCode />
   <span>ThingSpeak</span>
 </div>
+
 
       </div>
     </div>
@@ -341,6 +386,49 @@ function App() {
         </div>
       </div>
     </div>
+    {/* Project 4 */}
+<div className="project-card">
+  <div className="project-icon">🤖</div>
+
+  <div className="project-content">
+    <h3>AI Job Tracker</h3>
+
+    <p>
+      Developed a full-stack AI-powered Job Tracker application that
+      helps users manage job applications, track application status,
+      organize interview schedules, and view job statistics through
+      an interactive dashboard.
+    </p>
+
+    <div className="project-tech">
+      <span>React.js</span>
+      <span>Node.js</span>
+      <span>Express.js</span>
+      <span>MongoDB Atlas</span>
+      <span>JWT</span>
+      <span>Tailwind CSS</span>
+      <span>Axios</span>
+    </div>
+
+    <div className="project-links">
+      <a
+        href="https://github.com/shivanand-2002/AI-Job-Tracker"
+        target="_blank"
+        rel="noreferrer"
+      >
+        GitHub
+      </a>
+
+      <a
+        href="https://ai-job-tracker-mu.vercel.app/"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Live Demo
+      </a>
+    </div>
+  </div>
+</div>
 
   </div>
 </section>
