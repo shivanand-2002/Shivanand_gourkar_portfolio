@@ -1,87 +1,45 @@
-{/* Contact Section */}
-<section id="contact" className="py-16 bg-gray-50">
-  <div className="max-w-6xl mx-auto px-6">
+import { useState } from 'react';
+import SectionHeading from './SectionHeading.jsx';
+import { EMAIL, GITHUB, LINKEDIN } from '../data.js';
 
-    {/* Section Header */}
-    <div className="text-center mb-10">
-      <h2 className="text-4xl font-bold text-gray-900">
-        Let's Connect
-      </h2>
+export default function Contact() {
+  const [name, setName] = useState('');
+  const [message, setMessage] = useState('');
 
-      <p className="text-gray-600 mt-2">
-        Open to Software Developer, QA, Testing, Data Analyst, and Technology Opportunities
-      </p>
-    </div>
+  const onSubmit = (e) => {
+    e.preventDefault();
+    const subject = `Portfolio message from ${name.trim()}`;
+    const body = `${message.trim()}\n\n${name.trim()}`;
+    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  };
 
-
-    <div className="grid md:grid-cols-2 gap-8">
-
-      {/* Left Card */}
-      <div className="bg-white rounded-xl shadow-md p-8">
-
-        <h3 className="text-2xl font-semibold mb-4">
-          Get in Touch
-        </h3>
-
-        <p className="text-gray-600 mb-6">
-          I'm always open to discussing new opportunities,
-          projects, collaborations, and innovative ideas.
+  return (
+    <section className="block" id="contact">
+      <div className="wrap">
+        <SectionHeading>Contact</SectionHeading>
+        <p className="sub">
+          I&apos;m looking for a software engineering role where I can solve technical problems and learn from a team.
         </p>
-
-        <div className="space-y-4">
-
-          <a
-            href="mailto:shivanandhgourkar@gmail.com"
-            className="flex items-center gap-3 text-blue-600 hover:text-blue-800"
-          >
-            📧 shivanandhgourkar@gmail.com
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/shivanand-gourkar/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-3 text-blue-600 hover:text-blue-800"
-          >
-            💼 LinkedIn
-          </a>
-
-          <a
-            href="https://github.com/shivanand-2002"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-3 text-blue-600 hover:text-blue-800"
-          >
-            💻 GitHub
-          </a>
-
+        <div className="contact-grid">
+          <form className="term" onSubmit={onSubmit}>
+            <label>
+              Your name
+              <input type="text" name="name" autoComplete="name" required value={name} onChange={(e) => setName(e.target.value)} />
+            </label>
+            <label>
+              Message
+              <textarea name="message" required value={message} onChange={(e) => setMessage(e.target.value)} />
+            </label>
+            <button className="btn primary" type="submit">Write the email</button>
+            <p className="hint">This opens your email app with the message filled in.</p>
+          </form>
+          <div className="links">
+            <a href={`mailto:${EMAIL}`}><span>Email</span><span>{EMAIL}</span></a>
+            <a href={GITHUB} target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>shivanand-2002</span></a>
+            <a href={LINKEDIN} target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>shivanand-gourkar</span></a>
+          </div>
         </div>
       </div>
-
-
-      {/* Right Card */}
-      <div className="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-xl text-white shadow-md p-8 flex flex-col justify-center">
-
-        <h3 className="text-3xl font-bold mb-4">
-          Ready to Work Together?
-        </h3>
-
-        <p className="mb-6 text-blue-100">
-          Let's build meaningful software solutions together.
-          I'm available for Full Stack Java, Software Testing,
-          QA, and Data Analyst opportunities.
-        </p>
-
-        <a
-          href="mailto:YOUR_EMAIL@gmail.com"
-          className="inline-block bg-white text-blue-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
-        >
-          📧 Email Me
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-</section>
+    </section>
+  );
+}
