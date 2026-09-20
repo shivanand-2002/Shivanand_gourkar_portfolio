@@ -74,6 +74,8 @@ export const SKILL_GROUPS = [
   { title: 'Working knowledge', soft: true, items: ['Angular basics', 'Redux', 'Agile and Scrum'] },
 ];
 
+// Newest first. Each entry needs a different "title".
+// To add a school or college name, put it in "where", for example: 'Your College Name, 93.50%'
 export const JOURNEY = [
   {
     when: 'Apr 2026 to Jul 2026',
@@ -91,7 +93,6 @@ export const JOURNEY = [
     when: '2021 to 2025',
     title: 'B.E. in Electronics and Computer Engineering',
     where: 'PES Modern College of Engineering, CGPA 7.11',
-    details: ['HSC (Class 12), 2021: 93.50%. SSC (Class 10), 2019: 86.80%.'],
   },
   {
     when: 'Oct 2023 to Jan 2024',
@@ -104,4 +105,6 @@ export const JOURNEY = [
     ],
   },
   { when: '2023', title: 'Java Training', where: 'IIT Bombay' },
+  { when: '2021', title: 'HSC (Class 12)', where: '93.50%' },
+  { when: '2019', title: 'SSC (Class 10)', where: '86.80%' },
 ];
